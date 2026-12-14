@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Validate tool calls from local AI models with KIsiert AgentBridge.">
+  <title>KIsiert AgentBridge — Local tool call validation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav><a href="https://kisiert.de"><strong>KI<span>siert</span>.</strong> / AgentBridge</a>
+    <div class="navlinks"><a href="#validation">Validation</a><a href="index.html" hreflang="de">Deutsch</a></div>
+  </nav>
+  <main>
+    <section class="hero">
+      <p class="tag">Open source · Experimental alpha</p>
+      <h1>Validate tool calls from <span>local AI models.</span></h1>
+      <p class="lead">AgentBridge sits between your agent and model server. It checks generated tool calls against the definitions your agent supplies.</p>
+      <div class="buttons">
+        <a class="btn primary" href="https://github.com/okhlioub-web/kisiert-agentbridge/blob/main/README.en.md">Get started</a>
+        <a class="btn" href="https://github.com/okhlioub-web/kisiert-agentbridge">View on GitHub</a>
+      </div>
+    </section>
+    <section id="validation" class="section">
+      <h2>How validation works</h2>
+      <div class="grid">
+        <article class="card"><h3>Check the call</h3><p>Names, call IDs and JSON arguments must match the request and its tool schemas.</p></article>
+        <article class="card"><h3>Retry invalid output</h3><p>When validation fails, the model can generate a new response within a configurable retry limit.</p></article>
+        <article class="card"><h3>Return the result</h3><p>Your agent receives the validated response. It remains responsible for authorization and execution.</p></article>
+      </div>
+    </section>
+    <section class="section">
+      <h2>Try a local model</h2>
+      <p class="note">Hermes, oMLX, Ollama, LM Studio and llama.cpp setup guides are available. Real model runs have yet to be verified.</p>
+      <a class="btn" href="https://github.com/okhlioub-web/kisiert-agentbridge/blob/main/docs/integrations.md">Integration guide</a>
+      <a class="btn" href="https://github.com/okhlioub-web/kisiert-agentbridge/blob/main/CONTRIBUTING.md">Contribute</a>
+    </section>
+  </main>
+  <footer><a href="https://kisiert.de">KIsiert.de</a> · AgentBridge · Apache-2.0</footer>
+</body>
+</html>

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kisiert-agentbridge"
+version = "0.1.0"
+description = "Lokale Validierungsbrücke für KI-Tool-Aufrufe"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = ["jsonschema>=4.18,<5"]
+classifiers = ["Development Status :: 3 - Alpha", "Programming Language :: Python :: 3", "Topic :: Scientific/Engineering :: Artificial Intelligence"]
+
+[project.scripts]
+kisiert-agentbridge = "kisiert_agentbridge.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
