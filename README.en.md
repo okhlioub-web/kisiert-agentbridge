@@ -1,6 +1,6 @@
 # KIsiert AgentBridge
 
-[Deutsch](README.md) | English · [Product page](docs/index.html)
+[Deutsch](README.md) | English · [Product page](https://okhlioub-web.github.io/kisiert-agentbridge/en.html)
 
 **Local AI. More reliable tool calls.**
 

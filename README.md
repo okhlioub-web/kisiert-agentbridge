@@ -1,6 +1,6 @@
 # KIsiert AgentBridge
 
-[English](README.en.md) | Deutsch · [Produktseite](docs/index.html)
+[English](README.en.md) | Deutsch · [Produktseite](https://okhlioub-web.github.io/kisiert-agentbridge/)
 
 **Lokale KI. Verlässliche Tool-Aufrufe.**
 
@@ -71,7 +71,7 @@ Die Antwort enthält bei Erfolg einen validierten Tool-Aufruf. Die Wetterfunktio
 |---|---|
 | `GET /health` | Implementiert |
 | `GET /v1/models` | Weiterleitung |
-| `POST /v1/chat/completions` | Nicht-streamende Einzelantworten |
+| `POST /v1/chat/completions` | Einzelantworten als JSON oder gepufferte SSE-Ausgabe |
 | JSON-Schema 2020-12 (eingeschränkte Referenzen) | Implementiert |
 | Wiederholungen | 0–2, standardmäßig 1 |
 | Streaming / SSE | Gepufferte SSE-Ausgabe nach Validierung, kein Token-Streaming |
